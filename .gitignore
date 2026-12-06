@@ -55,3 +55,7 @@ wrangler.toml
 
 # Cloudflare Pages Functions 로컬 변수
 .dev.vars
+
+# 썸네일 원본 압축본(128MB, GitHub 100MB 제한 초과)과 PC 전용 바로가기
+/thumbnails/original.zip
+/thumbnails/*.lnk
